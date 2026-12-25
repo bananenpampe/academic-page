@@ -4,16 +4,17 @@ This repository is **Matthias Kellner's personal website**, created from the [al
 
 ## Where things live
 
-| Change                                                | Edit                                                                                |
-| ----------------------------------------------------- | ----------------------------------------------------------------------------------- |
-| Landing page text, profile image, banner              | `_pages/about.md` (banner file name in `banner:`; images in `assets/img/`)          |
-| News items                                            | `_news/YYYY-MM-DD-slug.md` (`inline: true` for one-liners)                          |
-| Research projects                                     | `_projects/*.md` (`giscus_comments: true` enables the comment section)              |
-| Publications                                          | `_bibliography/papers.bib` (`selected={true}` shows a paper on the landing page)    |
-| CV                                                    | `_data/cv.yml` (web version) and `assets/pdf/CV.pdf` (download)                     |
-| Socials                                               | `_data/socials.yml`                                                                 |
-| Site settings, feature flags, giscus IDs, plugin list | `_config.yml` (plugins must also be pinned in the `Gemfile`)                        |
-| Theme runtime (layouts, includes, Sass, tags)         | the owning `al_*` gem (see `docs/BOUNDARIES.md`); override locally only when needed |
+| Change                                                | Edit                                                                                                                           |
+| ----------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| Landing page text, profile image, banner              | `_pages/about.md` (banner file name in `banner:`; images in `assets/img/`)                                                     |
+| News items                                            | `_news/YYYY-MM-DD-slug.md` (`inline: true` for one-liners)                                                                     |
+| Research projects                                     | `_projects/*.md` (`giscus_comments: true` enables the comment section)                                                         |
+| Publications                                          | `_bibliography/papers.bib` (`selected={true}` shows a paper on the landing page)                                               |
+| Publications in the CV PDF                            | nowhere: `/update-publications` copies `papers.bib` to the CV repo (never edit it there)                                       |
+| CV                                                    | `_data/cv.yml` (web version); the PDF is built in the CV repo and fetched at deploy (`assets/pdf/CV.pdf` is only the fallback) |
+| Socials                                               | `_data/socials.yml`                                                                                                            |
+| Site settings, feature flags, giscus IDs, plugin list | `_config.yml` (plugins must also be pinned in the `Gemfile`)                                                                   |
+| Theme runtime (layouts, includes, Sass, tags)         | the owning `al_*` gem (see `docs/BOUNDARIES.md`); override locally only when needed                                            |
 
 Local overrides in use: `_layouts/about.liquid` (header banner + "try my work" card styles). Acknowledge new overrides with `bundle exec al-folio upgrade overrides accept <path>` and commit `.al-folio-overrides.yml`.
 
