@@ -7,10 +7,8 @@ cv:
   summary: >-
     I develop machine-learning methods for atomistic simulation, with a focus on uncertainty quantification.
     I am interested in determining when a model's predictions can be trusted and when they cannot, which is a
-    question central to deploying ML reliably in the physical sciences. I am also involved in the development of
-    universal machine learning potentials. I have developed the universal PET-MOLS model and applied it to study
-    amorphously formulated active pharmaceutical ingredients. I also build deep-learning models for predicting NMR
-    chemical shieldings (ShiftML), which I make available to the wider chemistry community.
+    question central to deploying ML reliably in the physical sciences. I also build deep-learning models for predicting
+    NMR chemical shieldings (ShiftML), which I make available to the wider chemistry community.
 
   social_networks:
     - network: GitHub
@@ -62,7 +60,7 @@ cv:
         highlights:
           - Develop uncertainty-quantification methods for machine-learning interatomic potentials.
           - Build deep-learning models for NMR chemical shieldings in molecular organic solids (ShiftML).
-          - Develop universal machine learning potentials for condensed organic matter (PET-MOLS).
+          - Contribute to widely used open-source software for atomistic machine learning.
 
       - company: TU Darmstadt, Krewald group, in collaboration with Janssen Pharmaceutica
         position: Working Student
@@ -82,6 +80,7 @@ cv:
       - bullet: "**SIAM Conference on Mathematical Aspects of Materials Science** - _Uncertainty quantification by direct propagation of shallow ensembles_. Pittsburgh, 2024."
 
     Contributed Talks:
+      - bullet: "**AI4Science Conference** - _End-to-End Uncertainty Quantification for Atomistic Machine Learning_. Mainz, 2026."
       - bullet: "**DPG Spring Meeting** - _NMR crystallography at finite temperatures_. Dresden, 2026."
       - bullet: "**NMRlipids Database Hackathon** - _Chemical shielding predictions in organic solids and beyond_. Bergen, 2025."
       - bullet: "**DPG Spring Meeting** - _Advancing chemical shielding predictions in organic solids_. Regensburg, 2025."
@@ -93,6 +92,7 @@ cv:
       - bullet: "**EPFL** - MSE-305 Introduction to Atomic-Scale Modeling (2024), teaching assistant."
       - bullet: "**EPFL** - MSE-421 Statistical Thermodynamics (2025), teaching assistant."
       - bullet: "**ICTP-MARVEL summer school** (2026), tutor."
+      - bullet: "**University of Bergen** - Workshop on machine-learning interatomic potentials (2026), co-taught with Philip Loche."
       - bullet: "**TUM** - Python programming for chemistry students (2022), tutor."
 
     Outreach, Service and Reviewing:
