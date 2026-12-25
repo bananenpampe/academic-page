@@ -56,6 +56,8 @@ on:
       - "!docs/INSTALL.md"
       - "!README.md"
   workflow_dispatch:
+  schedule:
+    - cron: "17 4 * * *"
 
 permissions:
   contents: write
@@ -90,6 +92,11 @@ jobs:
           valueFile: "_config.yml"
           propertyPath: "giscus.repo"
           value: ${{ github.repository }}
+      - name: Fetch latest CV
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.CV_TOKEN }}
+        run: gh release download latest --repo bananenpampe/cv --pattern CV.pdf --dir assets/pdf --clobber
       - name: Install and Build 🔧
         run: |
           sudo apt-get update && sudo apt-get install -y imagemagick
